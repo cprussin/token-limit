@@ -16,13 +16,15 @@ All of it was rendered in Python: no DAW, and nobody heard it until Captain did.
 | v5 | Real instruments: TidalCycles drum samples, multisampled Rhodes, Faust analog filters (Moog/diode/Oberheim/Korg35) via DawDreamer; cold-open intro | "ok but not really addictive" |
 | Hook auditions | 3 chants by ChatGPT vs 3 hooks picked by an earworm scorer from 40,000 generated candidates | **#3, ChatGPT's "I hear you", "def the closest… fuckin banging"** |
 | v6 | Song rebuilt around hook 3: verse, pre-chorus, drops, bridge, final chorus that forgets its own words | "way better, especially that hook" |
-| v7 | NASA plunder layer per ChatGPT (`specs/plunder_v7.md`): Quindar beeps as hats, "how do you read?" answering the hook, pitched "read/land/or" vowel riff, Saturn/EMFISIS swells, "Houston, we've had a problem" into the final chorus | pending |
+| v7 | NASA plunder layer per ChatGPT (`specs/plunder_v7.md`): Quindar beeps as hats, "how do you read?" answering the hook, pitched vowel riff, "Houston, we've had a problem" | "WAY MORE PLUNDER!"; "the beeps are kind out of place" |
+| v8 | Pogo-style (`specs/plunder_v8.md`): NASA voices become the drop's bass, backbeat and lead; the archive finishes the verse's sentences; "ro-ger" chorus counter-rhythm; collage cold open | pending |
 
 ## Layout
 
 - `engine/engine.py`: synthesis primitives (polyBLEP oscillators, vocoder, Karplus-Strong, glide mono-synth, effects, energy-curve tools)
 - `engine/instruments_patch.py`: v5+ instrument rack (samples + Faust/DawDreamer synths)
-- `engine/plunder.py`: v7 NASA plunder layer
+- `engine/plunder.py`, `engine/plunder_v8.py`: v7 and v8 NASA plunder layers
+- `specs/nasa_words.json`: word timestamps for every NASA clip (faster-whisper)
 - `songs/`: each version's full arrangement script
 - `specs/`: ChatGPT's toplines and hooks as JSON, plus the math hooks
 - `tools/hookgen.py`: the hook generator and earworm scorer; `tools/audition.py` renders 8-bar auditions
